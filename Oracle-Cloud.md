@@ -29,6 +29,6 @@
 - Assign cloud account administrator role : 계정에 관리자 권한을 주기 위한 옵션
 <img width="750" alt="image" src="https://github.com/KUBER-LOUDY/kuber-loudy-spring-boot/assets/77730511/a41a48f9-49a5-4497-85ac-48c1c8381287">
 
-
+4. 등록할 유저의 이메일에서 인증 확인 버튼 누르고 비밀번호 등록
 
 
