@@ -16,6 +16,18 @@
 앱스토어 `Oracle Mobile Authenticator` 앱 다운 후 화면에 띄워주는 QR코드로 계정 추가
 <img width="680" alt="image" src="https://github.com/KUBER-LOUDY/kuber-loudy-spring-boot/assets/77730511/a51b0ff0-52ef-4558-8c42-0602c9cb75bb">
 
+## 개발자 계정 추가 및 권한 인증
+1. `Identity & Security` > `Domain` 
+<img width="752" alt="스크린샷 2023-07-27 오후 3 18 52" src="https://github.com/KUBER-LOUDY/kuber-loudy-spring-boot/assets/77730511/9348554a-7d45-4fd7-bfd0-15ffe32406e8">
+
+2. `Default` 이동 > `Users` 선택 > `Create User` 선택
+<img width="752" alt="스크린샷 2023-07-27 오후 3 20 08" src="https://github.com/KUBER-LOUDY/kuber-loudy-spring-boot/assets/77730511/3fe70c1c-c5fd-47a4-a238-68ea947f7f30">
+<img width="752" alt="image" src="https://github.com/KUBER-LOUDY/kuber-loudy-spring-boot/assets/77730511/0567a943-6bb4-44ca-8ed8-7c803f83b9b6">
+
+3. 정보 입력 및 그룹 할당
+- 아래 화면의 정보를 채운 후 Create
+- Assign cloud account administrator role : 계정에 관리자 권한을 주기 위한 옵션
+<img width="750" alt="image" src="https://github.com/KUBER-LOUDY/kuber-loudy-spring-boot/assets/77730511/a41a48f9-49a5-4497-85ac-48c1c8381287">
 
 
 
