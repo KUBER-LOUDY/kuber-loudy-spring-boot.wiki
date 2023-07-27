@@ -1,4 +1,4 @@
-# 무료 계정 등록
+# 무료 크레딧 계정 등록
 ## 루트 계정 인증 및 로그인
 1. `https://www.oracle.com/kr/cloud/free/#always-free` 에서 아래 기본 정보 입력 후 메일 인증
 2. 기억해야 하는 정보
@@ -30,5 +30,3 @@
 <img width="750" alt="image" src="https://github.com/KUBER-LOUDY/kuber-loudy-spring-boot/assets/77730511/a41a48f9-49a5-4497-85ac-48c1c8381287">
 
 4. 등록할 유저의 이메일에서 인증 확인 버튼 누르고 비밀번호 등록
-
-
